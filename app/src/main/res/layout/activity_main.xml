@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_launch" android:orientation="vertical" android:gravity="center_horizontal"
+    android:padding="24dp">
+    <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1"/>
+    <ImageView android:layout_width="108dp" android:layout_height="108dp" android:padding="18dp"
+        android:background="@drawable/bg_logo_circle" android:src="@drawable/ic_medicare_logo"
+        android:contentDescription="MediCare logo"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:text="MediCare" android:textColor="@color/white"
+        android:textStyle="bold" android:textSize="38sp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp" android:text="Smart Health &amp; Pill Reminder"
+        android:textColor="#DEF5F4" android:textSize="16sp" android:gravity="center"/>
+    <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Track pills &amp; clinic visits easily." android:textColor="@color/white"
+        android:textSize="20sp" android:textStyle="bold" android:gravity="center"/>
+    <Button android:id="@+id/btnGetStarted" android:layout_width="match_parent" android:layout_height="54dp"
+        android:layout_marginTop="28dp" android:text="Get Started  →" android:textAllCaps="false"
+        android:textSize="17sp" android:textStyle="bold" android:textColor="@color/deep_navy" android:background="@drawable/bg_orange"/>
+    <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="0.35"/>
+</LinearLayout>

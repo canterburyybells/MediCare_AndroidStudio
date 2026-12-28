@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:paddingBottom="32dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnProfileBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_back_circle"
+                android:contentDescription="Back"
+                android:padding="8dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_arrow_back" />
+
+            <TextView
+                style="@style/HeaderTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:text="Profile &amp; Settings" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/HintText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Personalize your MediCare experience" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Display Name" />
+
+        <EditText
+            android:id="@+id/editDisplayName"
+            style="@style/Input"
+            android:hint="Your name"
+            android:singleLine="true" />
+
+        <Button
+            android:id="@+id/btnSaveProfile"
+            style="@style/PrimaryButton"
+            android:text="Save Name" />
+
+        <Switch
+            android:id="@+id/switchNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:checked="true"
+            android:text="Medication Notifications"
+            android:textColor="@color/navy"
+            android:textSize="16sp" />
+
+        <TextView
+            style="@style/HintText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Allow medication reminders on your device. Android permissions may be required." />
+
+        <Button
+            android:id="@+id/btnTryAlarm"
+            style="@style/SecondaryButton"
+            android:text="Preview Medication Alarm" />
+
+        <TextView
+            style="@style/SectionTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="About MediCare" />
+
+        <TextView
+            style="@style/HintText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:lineSpacingExtra="7dp"
+            android:text="MediCare 1.0 — student prototype. Offline medication schedules, intake logs, low-stock tracking and appointment notes. This app is not medical advice or a hospital system." />
+
+        <Button
+            android:id="@+id/btnBackWelcome"
+            style="@style/SecondaryButton"
+            android:text="Return to Welcome Screen" />
+    </LinearLayout>
+</ScrollView>

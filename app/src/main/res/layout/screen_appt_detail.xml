@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <ImageButton android:id="@+id/btnBackAppts"
+            android:layout_width="40dp" android:layout_height="40dp"
+            android:background="@drawable/bg_back_circle"
+            android:contentDescription="Back" android:padding="8dp"
+            android:scaleType="centerInside" android:src="@drawable/ic_arrow_back"/>
+        <TextView style="@style/HeaderTitle" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:layout_marginStart="12dp"
+            android:textSize="22sp" android:text="Visit Info"/>
+    </LinearLayout>
+
+    <TextView android:id="@+id/txtApptDetailTitle" style="@style/SectionTitle"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"/>
+    <TextView android:id="@+id/txtApptDetailBody" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp" android:textSize="14sp" android:textColor="@color/gray" android:lineSpacingExtra="4dp"/>
+
+    <FrameLayout android:id="@+id/boxDetailMap" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="10dp"
+        android:background="@drawable/bg_input" android:padding="2dp">
+        <WebView android:id="@+id/webDetailMap" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    </FrameLayout>
+
+    <Button android:id="@+id/btnOpenMap" style="@style/PrimaryButton"
+        android:layout_height="48dp" android:layout_marginTop="10dp" android:text="🧭 Open Google Maps"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="8dp">
+        <Button android:id="@+id/btnEditAppt" style="@style/SecondaryButton"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp"
+            android:layout_marginTop="0dp" android:text="Edit"/>
+        <Space android:layout_width="8dp" android:layout_height="1dp"/>
+        <Button android:id="@+id/btnDeleteAppt" style="@style/SecondaryButton"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp"
+            android:layout_marginTop="0dp" android:textColor="@color/red" android:text="Delete"/>
+    </LinearLayout>
+</LinearLayout>

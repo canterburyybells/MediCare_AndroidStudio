@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="62dp" android:background="@color/white"
+    android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="5dp" android:elevation="10dp">
+    <TextView android:id="@+id/navHome" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:text="Home" android:textColor="@color/teal" android:textSize="12sp" android:textStyle="bold" android:gravity="center"/>
+    <TextView android:id="@+id/navMeds" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:text="Medicines" android:textColor="@color/gray" android:textSize="12sp" android:gravity="center"/>
+    <TextView android:id="@+id/navAppts" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:text="Visits" android:textColor="@color/gray" android:textSize="12sp" android:gravity="center"/>
+    <TextView android:id="@+id/navHistory" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:text="History" android:textColor="@color/gray" android:textSize="12sp" android:gravity="center"/>
+    <TextView android:id="@+id/navProfile" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:text="Profile" android:textColor="@color/gray" android:textSize="12sp" android:gravity="center"/>
+</LinearLayout>

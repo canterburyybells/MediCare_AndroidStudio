@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#142D48</color>
+    <color name="deep_navy">#0A111F</color>
+    <color name="teal">#148F8B</color>
+    <color name="teal_bright">#14B8A6</color>
+    <color name="teal_mint">#2DD4BF</color>
+    <color name="teal_dark_start">#0B3B3C</color>
+    <color name="teal_dark_end">#115E59</color>
+    <color name="teal_light">#E6F7F5</color>
+    <color name="orange">#F97316</color>
+    <color name="orange_light">#FFF1E6</color>
+    <color name="orange_badge_bg">#FFEDD5</color>
+    <color name="orange_badge_text">#C2410C</color>
+    <color name="light_bg">#F5F8FC</color>
+    <color name="gray">#657487</color>
+    <color name="slate_muted">#94A3B8</color>
+    <color name="gray_circle">#E2E8F0</color>
+    <color name="border">#E1E9F0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="red">#B94048</color>
+    <color name="alarm_surface">#1B2436</color>
+    <color name="alarm_crimson_bg">#3B1822</color>
+    <color name="alarm_crimson_text">#F87171</color>
+</resources>
